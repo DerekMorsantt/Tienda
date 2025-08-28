@@ -6,7 +6,7 @@ import modules.Producto;
 
 public class panelProducto {
 
-    public JPanel getPanel() {
+    public JPanel getPanel( String listaProductos) {
         JPanel mainPanel = new JPanel(new GridBagLayout());
         GridBagConstraints gbc = new GridBagConstraints();
 

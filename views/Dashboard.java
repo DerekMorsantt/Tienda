@@ -9,7 +9,7 @@ public class Dashboard {
 
     JFrame miVentana;
 
-    public Dashboard() {
+    public Dashboard(String listaProductos) {
         miVentana = new JFrame();
         miVentana.setTitle("Fake Store");
         miVentana.setSize(1300, 800);
@@ -18,7 +18,7 @@ public class Dashboard {
         miVentana.setLocationRelativeTo(null);
 
         panelProducto loginPanel = new panelProducto();
-        miVentana.add(loginPanel.getPanel(), BorderLayout.CENTER);
+        miVentana.add(loginPanel.getPanel(listaProductos), BorderLayout.CENTER);
 
         panelBuscador panelBanner = new panelBuscador();
         miVentana.add(panelBanner.getBanner(), BorderLayout.WEST);
